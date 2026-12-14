@@ -1,0 +1,72 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - img "BuggyBoard" [ref=e7]
+      - heading "BuggyBoard" [level=1] [ref=e8]
+    - generic [ref=e9]:
+      - search "Search bugs by title" [ref=e11]
+      - button "New Bug" [ref=e13] [cursor=pointer]
+      - button "Logout" [ref=e15] [cursor=pointer]
+  - main [ref=e16]:
+    - generic [ref=e17]:
+      - group "Filter by bug state" [ref=e19]:
+        - button "Open" [ref=e20] [cursor=pointer]
+        - button "Closed" [ref=e21] [cursor=pointer]
+      - table "Bugs" [ref=e24]:
+        - rowgroup [ref=e25]:
+          - row [ref=e26]:
+            - columnheader "ID" [ref=e27]:
+              - button "ID" [ref=e28] [cursor=pointer]
+            - columnheader "Severity" [ref=e30]:
+              - button "Severity" [ref=e31] [cursor=pointer]:
+                - text: Severity
+                - generic [aria-hidden] [ref=e32]: ↓
+            - columnheader "Title" [ref=e33]:
+              - button "Title" [ref=e34] [cursor=pointer]
+            - columnheader "Owner" [ref=e36]:
+              - button "Owner" [ref=e37] [cursor=pointer]
+        - rowgroup [ref=e39]:
+          - button [ref=e40] [cursor=pointer]:
+            - cell "3" [ref=e41]
+            - cell "HIGH" [ref=e42]
+            - cell "gfgh erh erh" [ref=e44]
+            - cell "buggy" [ref=e45]
+          - button [ref=e46] [cursor=pointer]:
+            - cell "4" [ref=e47]
+            - cell "HIGH" [ref=e48]
+            - cell "Playwright-created bug 1797223467119" [ref=e50]
+            - cell "buggy" [ref=e51]
+          - button [ref=e52] [cursor=pointer]:
+            - cell "1" [ref=e53]
+            - cell "MID" [ref=e54]
+            - cell "KM - bug 01" [ref=e56]
+            - cell "buggy" [ref=e57]
+          - button [ref=e58] [cursor=pointer]:
+            - cell "2" [ref=e59]
+            - cell "MID" [ref=e60]
+            - 'cell "eret ggfbrter heh `" [ref=e62]'
+            - cell "ere r" [ref=e63]
+  - dialog "Create bug" [ref=e64]:
+    - generic [ref=e66]:
+      - generic [ref=e67]:
+        - heading "Create bug" [level=2] [ref=e68]
+        - button "Close" [ref=e69] [cursor=pointer]: ×
+      - generic [ref=e71]:
+        - generic [ref=e72]:
+          - generic [ref=e73]: Title
+          - textbox "Title" [active] [ref=e74]
+        - generic [ref=e75]:
+          - generic [ref=e76]: Severity
+          - combobox "Severity" [ref=e77]:
+            - option "HIGH"
+            - option "MID" [selected]
+            - option "LOW"
+        - generic [ref=e78]:
+          - generic [ref=e79]: Owner
+          - textbox "Owner" [ref=e80]: buggy
+        - generic [ref=e81]:
+          - generic [ref=e82]: Description
+          - textbox "Description" [ref=e83]
+        - generic [ref=e84]:
+          - button "Cancel" [ref=e85] [cursor=pointer]
+          - button "Save" [ref=e86] [cursor=pointer]
